@@ -1,71 +1,75 @@
 # Hi, I'm Tawfiq
 
-**Backend/Systems Developer** with 3+ years of enterprise experience at Nokia, specializing in Python/Django web applications, C systems programming (POSIX, network protocols), and DevOps automation.
+**AI Integration Engineer** — I build LLM-powered applications, automate business workflows, and develop MCP integrations for AI tools.
 
-- 🔧 **Currently**: Building production telecom infrastructure at Nokia  
-- 📍 **Location**: UAE - Dubai
-- 💻 **Stack**: Python • Django • Docker • Linux • C
-  
+- 🤖 **Focus**: AI-powered web apps, RAG pipelines, MCP development, workflow automation
+- 📍 **Location**: Dubai, UAE
+- 💼 **Background**: 3 years enterprise software at Nokia + AI systems deployment
+
 ---
 
-## Professional Experience
+## What I Build
 
-### Nokia Solutions and Networks | Software Developer
-**Oct 2022 - Present • Budapest, Hungary**
+**AI-Powered Applications**
+- Document intelligence apps (OCR, passport/ID extraction, KYC automation)
+- RAG pipelines with LangChain and vector databases
+- Claude API integrations with custom tooling and MCP connectors
+- MCP servers compatible with Claude, Claude Code, Codex, Cursor, and other AI tools
 
-**Developer Productivity:**
-- Built custom web IDE reducing file generation time by **95%** (30min → 2min)
-- Developed internal error code search tool for rapid debugging
-- Created 3 CLI tools used by 10+ engineers daily, cutting manual work by **60%**
+**Selected Project**
+- [RocketReach MCP Server](https://github.com/ltlx4/RocketReach-MCP) — MCP integration for RocketReach people search, contact lookup, and company enrichment workflows
 
-**Systems Programming:**
-- Developed C-based RPC implementations using POSIX system calls for BSD/Linux interoperability
-- Network programming with TCP, UDP, SCTP in production telecom infrastructure
-- Debugged kernel-level operations improving system reliability
+**Full Stack & Workflow Automation**
+- Full-stack web apps with AI integrations (Django, FastAPI, HTMX)
+- n8n and Make.com pipelines connected to LLM backends
+- Business process automation with AI agents
 
-**Legacy Modernization:**
-- Resurrected abandoned 15-year-old Laravel application
-- Documented previously undocumented critical systems
-
-### Artive | Web Developer Intern
-**Feb 2022 - Jun 2022 • Budapest, Hungary**
-- Integrated AI/ML models into client websites
-- Built responsive UIs with Tailwind CSS and Bootstrap
+**Security as a Complementary Strength**
+- CTF-driven security practice that sharpens debugging, adversarial thinking, and systems-level analysis
+- Web application exploitation, OSINT, PCAP forensics, and reverse engineering
+- Security-aware engineering for AI tools, automation pipelines, and full-stack applications
 
 ---
 
 ## Tech Stack
 
-**Backend & Systems:**  
-C (POSIX, System Calls) • Python • Django • Flask • FastAPI
+**AI & LLMs:**
+LangChain • RAG • Ollama • llama.cpp • vLLM • OpenClaw • OpenAI API • Codex • Claude API • Claude Code • MCP
 
-**Frontend:**  
-JavaScript (ES6+) • HTML/CSS • Bootstrap • HTMX
+**Backend:**
+Python • Django • FastAPI • Flask • Redis • PostgreSQL • Celery
 
-**Databases:**  
-PostgreSQL • MySQL • SQLite • Redis
+**Frontend:**
+JavaScript • HTMX • Tailwind CSS • Bootstrap
 
-**DevOps & Tools:**  
-Docker • Linux • Azure • Git • Jenkins • Celery • Nginx
+**Infrastructure:**
+Docker • Linux • Azure • Nginx • CI/CD
 
-**Automation:**  
-Selenium • Bash Scripting • CI/CD
+**Automation:**
+Python • Bash • n8n • Make.com • Selenium
 
 ---
 
-## Contact
+## Experience
 
-- **Email**: tawfiq.said00@gmail.com  
-- **Portfolio**: [tawfiqsaid.netlify.app](https://tawfiqsaid.netlify.app)  
-- **LinkedIn**: [linkedin.com/in/tawfiqsaid](https://www.linkedin.com/in/tawfiqsaid/)
+**Nokia Solutions and Networks** — Software Developer | Budapest, Hungary | Oct 2022 – Jan 2026
+- Built internal AI tooling that reduced engineer file generation time by 95%
+- Developed 3 CLI tools used daily by 10+ engineers
+- Systems programming in C (POSIX, TCP/UDP/SCTP) for telecom infrastructure
 
 ---
 
 ## Education & Certifications
 
-**BSc Computer Science** • University of Debrecen (GPA: 4.12/5)
+**BSc Computer Science** — University of Debrecen (GPA: 4.12/5)
 
-**Certifications:**
 - Microsoft Azure AI Essentials (2025)
 - Certified SAFe 6 Practitioner (2024)
-- Cisco CCNA Routing and Switching (2020)
+- Cisco CCNA (2020)
+
+---
+
+## Contact
+
+💼 [linkedin.com/in/tawfiqsaid](https://linkedin.com/in/tawfiqsaid)
+📧 [Tawfiq.said00@gmail.com](mailto:Tawfiq.said00@gmail.com)
