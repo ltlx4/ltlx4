@@ -16,7 +16,8 @@
 - Claude API integrations with custom tooling and MCP connectors
 - MCP servers compatible with Claude, Claude Code, Codex, Cursor, and other AI tools
 
-**Selected Project**
+**Selected Projects**
+- [DXB Guide — Dubai Tourism RAG](https://github.com/ltlx4/tourism-RAG) — Ollama-first FastAPI assistant with hybrid FTS5/vector retrieval, Qwen reranking, grounded citations, and configurable local or hosted AI providers
 - [RocketReach MCP Server](https://github.com/ltlx4/RocketReach-MCP) — MCP integration for RocketReach people search, contact lookup, and company enrichment workflows
 
 **Full Stack & Workflow Automation**
