@@ -13,7 +13,7 @@ Currently a Software Engineer at Freehold Solutions in Dubai; previously 3+ year
 
 | Project | What it is |
 | --- | --- |
-| [**DXB Guide: Dubai tourism RAG**](https://github.com/ltlx4/tourism-RAG) | FastAPI RAG assistant. Hybrid retrieval (SQLite FTS5 + `nomic-embed-text` vectors) with reciprocal rank fusion, citation validation, prompt-injection boundaries, a Recall@K / MRR benchmark, and swappable local (Ollama) or hosted LLMs. |
+| [**DXB Guide: Dubai tourism RAG**](https://github.com/ltlx4/tourism-RAG) | FastAPI RAG assistant with a 110-question retrieval benchmark across keyword, semantic, hybrid and reranked search (semantic became the default after beating my hybrid fusion), citation validation, prompt-injection boundaries, and swappable local (Ollama) or hosted LLMs. |
 | [**RocketReach MCP server**](https://github.com/ltlx4/RocketReach-MCP) | FastMCP server that gives Claude and other MCP clients people search, person enrichment and company lookup through the RocketReach API. |
 
 ### In production (closed source)
@@ -24,7 +24,7 @@ Currently a Software Engineer at Freehold Solutions in Dubai; previously 3+ year
 
 ### Stack
 
-**AI & LLMs:** OpenAI, Claude and Gemini APIs · RAG · MCP (FastMCP) · embeddings · hybrid retrieval · retrieval evaluation · Ollama
+**AI & LLMs:** OpenAI, Claude and Gemini APIs · RAG · MCP (FastMCP) · embeddings · semantic & hybrid search · retrieval evaluation · Ollama
 **Backend:** Python · Django · FastAPI · Flask · REST APIs · PostgreSQL · MySQL · SQLite · Redis · C (POSIX)
 **Infrastructure:** Docker · Azure · Linux · Jenkins CI/CD · Git
 **Frontend:** HTMX · JavaScript · Tailwind CSS
