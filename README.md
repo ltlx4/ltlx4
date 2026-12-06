@@ -1,76 +1,34 @@
-# Hi, I'm Tawfiq
+# Tawfiq Said
 
-**AI Integration Engineer** — I build LLM-powered applications, automate business workflows, and develop MCP integrations for AI tools.
+**Applied AI & Backend Engineer** · Dubai, UAE
 
-- 🤖 **Focus**: AI-powered web apps, RAG pipelines, MCP development, workflow automation
-- 📍 **Location**: Dubai, UAE
-- 💼 **Background**: 3 years enterprise software at Nokia + AI systems deployment
+I build LLM-powered tools that real teams use every day, and the Python backends behind them.
+Currently a Software Engineer at Freehold Solutions in Dubai; previously 3+ years as a Software Developer at Nokia.
 
----
-
-## What I Build
-
-**AI-Powered Applications**
-- Document intelligence apps (OCR, passport/ID extraction, KYC automation)
-- RAG pipelines with LangChain and vector databases
-- Claude API integrations with custom tooling and MCP connectors
-- MCP servers compatible with Claude, Claude Code, Codex, Cursor, and other AI tools
-
-**Selected Projects**
-- [DXB Guide — Dubai Tourism RAG](https://github.com/ltlx4/tourism-RAG) — Ollama-first FastAPI assistant with hybrid FTS5/vector retrieval, Qwen reranking, grounded citations, and configurable local or hosted AI providers
-- [RocketReach MCP Server](https://github.com/ltlx4/RocketReach-MCP) — MCP integration for RocketReach people search, contact lookup, and company enrichment workflows
-
-**Full Stack & Workflow Automation**
-- Full-stack web apps with AI integrations (Django, FastAPI, HTMX)
-- n8n and Make.com pipelines connected to LLM backends
-- Business process automation with AI agents
-
-**Security as a Complementary Strength**
-- CTF-driven security practice that sharpens debugging, adversarial thinking, and systems-level analysis
-- Web application exploitation, OSINT, PCAP forensics, and reverse engineering
-- Security-aware engineering for AI tools, automation pipelines, and full-stack applications
+🌐 [tawfiqsaid.netlify.app](https://tawfiqsaid.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/tawfiqsaid) · 📧 [tawfiq.said00@gmail.com](mailto:tawfiq.said00@gmail.com)
 
 ---
 
-## Tech Stack
+### Featured projects
 
-**AI & LLMs:**
-LangChain • RAG • Ollama • llama.cpp • vLLM • OpenClaw • OpenAI API • Codex • Claude API • Claude Code • MCP
+| Project | What it is |
+| --- | --- |
+| [**DXB Guide: Dubai tourism RAG**](https://github.com/ltlx4/tourism-RAG) | FastAPI RAG assistant. Hybrid retrieval (SQLite FTS5 + `nomic-embed-text` vectors) with reciprocal rank fusion, citation validation, prompt-injection boundaries, a Recall@K / MRR benchmark, and swappable local (Ollama) or hosted LLMs. |
+| [**RocketReach MCP server**](https://github.com/ltlx4/RocketReach-MCP) | FastMCP server that gives Claude and other MCP clients people search, person enrichment and company lookup through the RocketReach API. |
 
-**Backend:**
-Python • Django • FastAPI • Flask • Redis • PostgreSQL • Celery
+### In production (closed source)
 
-**Frontend:**
-JavaScript • HTMX • Tailwind CSS • Bootstrap
+- **AI Power of Attorney generator:** Django + HTMX + OpenAI. It reads passport and Emirates ID photos and produces a translated legal document in seconds instead of 30+ minutes. Handles about 50 documents a month.
+- **Bilingual website chatbot:** Zoho SalesIQ + OpenAI, answering in Arabic and English from a curated knowledge base. It has guardrails, routes chats to a live agent or a lead form, and caps replies per session to control cost.
+- **Web IDE at Nokia:** a custom Django XML editor for monitoring-macro configs that cut file preparation from 20–30 minutes to 1–2.
 
-**Infrastructure:**
-Docker • Linux • Azure • Nginx • CI/CD
+### Stack
 
-**Automation:**
-Python • Bash • n8n • Make.com • Selenium
-
----
-
-## Experience
-
-**Nokia Solutions and Networks** — Software Developer | Budapest, Hungary | Oct 2022 – Jan 2026
-- Built internal AI tooling that reduced engineer file generation time by 95%
-- Developed 3 CLI tools used daily by 10+ engineers
-- Systems programming in C (POSIX, TCP/UDP/SCTP) for telecom infrastructure
+**AI & LLMs:** OpenAI, Claude and Gemini APIs · RAG · MCP (FastMCP) · embeddings · hybrid retrieval · retrieval evaluation · Ollama
+**Backend:** Python · Django · FastAPI · Flask · REST APIs · PostgreSQL · MySQL · SQLite · Redis · C (POSIX)
+**Infrastructure:** Docker · Azure · Linux · Jenkins CI/CD · Git
+**Frontend:** HTMX · JavaScript · Tailwind CSS
 
 ---
 
-## Education & Certifications
-
-**BSc Computer Science** — University of Debrecen (GPA: 4.12/5)
-
-- Microsoft Azure AI Essentials (2025)
-- Certified SAFe 6 Practitioner (2024)
-- Cisco CCNA (2020)
-
----
-
-## Contact
-
-💼 [linkedin.com/in/tawfiqsaid](https://linkedin.com/in/tawfiqsaid)
-📧 [Tawfiq.said00@gmail.com](mailto:Tawfiq.said00@gmail.com)
+BSc Computer Science, University of Debrecen · Arabic (native), English (fluent), Hungarian (conversational) · TryHackMe top 3%
